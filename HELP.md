@@ -18,4 +18,8 @@
 
 ## Git Logo
 
-![Git Logo](https://git-scm.com/images/logos/downloads/Git-Logo-2Color.png)
+## Project Screenshots
+
+![Screenshot 1](photo/Screenshot%202026-12-02%20085012.png)
+
+![Screenshot 2](photo/Screenshot%202026-12-02%20085026.png)
